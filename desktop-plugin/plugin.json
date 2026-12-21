@@ -1,0 +1,12 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "kiln-1200",
+  "displayName": "Kiln 1200",
+  "version": "1.1.0",
+  "description": "Warm dark and light color schemes for Antigravity with subtle CSS-animated SVG wallpapers.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/theme Build the Kiln 1200 dark theme plugin using our bundled palette (#0B0A09 bg, #E8E2D6 fg, #FF6B1A accent) and assets/wallpaper-kiln-dark.svg for Home and Chat.",
+    "/theme Build the Kiln Paper light theme plugin using our bundled palette (#F4EFE6 bg, #1C1917 fg, #B8440E accent) and assets/wallpaper-kiln-light.svg for Home and Chat."
+  ]
+}

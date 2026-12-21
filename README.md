@@ -109,6 +109,25 @@ Add to `~/.gemini/antigravity-cli/settings.json`:
 
 ---
 
+## Antigravity Desktop App (`v2.42.0+`)
+
+The Desktop App supports custom color palettes, Prism syntax overrides, and **CSS-animated SVG wallpapers** for the Home and Chat views.
+
+`desktop-plugin/` bundles:
+
+- `plugin.json` — validated plugin manifest
+- `assets/logo.svg` — plugin card icon
+- `assets/wallpaper-kiln-dark.svg` — warm dark canvas with subtle rising edge embers (`prefers-reduced-motion` aware)
+- `assets/wallpaper-kiln-light.svg` — warm paper canvas with slow drifting motes (`prefers-reduced-motion` aware)
+
+```bash
+agy plugin install ./desktop-plugin
+```
+
+See [desktop-plugin/README.md](desktop-plugin/README.md) for applying the preset with `/theme` in Antigravity App.
+
+---
+
 ## Cross-terminal exports
 
 Generated from `themes/` via `node scripts/build-ports.mjs`:
