@@ -1,8 +1,14 @@
 # Kiln 1200
 
-A warm, high-contrast color scheme for **Antigravity CLI (`agy` v1.6.1+)** with dark, OLED, soft, and light variants, matching status line script, and Ghostty, Windows Terminal, iTerm2, and Base16 exports.
+`agy CLI v1.6.1+` · 4 variants (Dark, OLED, Soft, Light) · MIT
+
+Warm dark and light color schemes for **Antigravity CLI**, with a matching status line script and Ghostty, Windows Terminal, iTerm2, and Base16 exports.
 
 ![Kiln 1200 Palette](assets/palette.svg)
+
+```text
+/theme import https://github.com/titanxdevz/kiln-1200/blob/main/themes/kiln-1200.json
+```
 
 ---
 
@@ -17,15 +23,7 @@ A warm, high-contrast color scheme for **Antigravity CLI (`agy` v1.6.1+)** with 
 
 ---
 
-## Quick install (1 command)
-
-Inside `agy`, run:
-
-```text
-/theme import https://github.com/titanxdevz/kiln-1200/blob/main/themes/kiln-1200.json
-```
-
-For the paired light theme:
+## Install other variants
 
 ```text
 /theme import https://github.com/titanxdevz/kiln-1200/blob/main/themes/kiln-paper.json
