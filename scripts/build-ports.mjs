@@ -163,7 +163,7 @@ function toBase16(t, slug) {
 write("ports/base16/kiln-1200.yaml", toBase16(kiln, "kiln-1200"));
 write("ports/base16/kiln-paper.yaml", toBase16(paper, "kiln-paper"));
 
-// 5. Crisp typographic SVG palette swatch card (zero AI slop)
+// Typographic SVG palette swatch card
 function swatchRow(title, items, y, fg, muted) {
   const cellW = 104;
   const gap = 10;
@@ -212,7 +212,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="870" height="470" vi
   <rect width="870" height="470" rx="8" fill="${kiln.colors.bg}" stroke="${kiln.colors.border}" stroke-width="1"/>
   <rect x="40" y="34" width="6" height="28" rx="1" fill="${kiln.colors.accent}"/>
   <text x="58" y="52" fill="${kiln.colors.fg}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">KILN 1200</text>
-  <text x="58" y="70" fill="${kiln.colors.mutedFg}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Warm carbon soot, unbleached bone, molten glaze orange. Zero neon purple.</text>
+  <text x="58" y="70" fill="${kiln.colors.mutedFg}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Warm dark palette for Antigravity CLI, Ghostty, Windows Terminal, and iTerm2.</text>
   <text x="830" y="52" text-anchor="end" fill="${kiln.colors.dimFg}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">AGY CLI v1.6.1+</text>
   <line x1="40" y1="90" x2="830" y2="90" stroke="${kiln.colors.border}" stroke-width="1"/>
   ${swatchRow("SURFACES &amp; CORE", uiRow1, 114, kiln.colors.fg, kiln.colors.mutedFg)}

@@ -1,8 +1,6 @@
 # Kiln 1200
 
-A warm, high-contrast color scheme for **Antigravity CLI (`agy` v1.6.1+)** built around physical kiln materials: carbon soot (`#0B0A09`), unbleached bone (`#E8E2D6`), molten glaze orange (`#FF6B1A`), celadon oxide, verdigris, brass, and iron oxide.
-
-No neon purple. No sterile `#000000` default. No washed-out slate. Every foreground role is checked for WCAG readability against its real surface.
+A warm, high-contrast color scheme for **Antigravity CLI (`agy` v1.6.1+)** with dark, OLED, soft, and light variants, matching status line script, and Ghostty, Windows Terminal, iTerm2, and Base16 exports.
 
 ![Kiln 1200 Palette](assets/palette.svg)
 
