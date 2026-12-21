@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="470" viewBox="0 0 870 470" fill="none">
+  <rect width="870" height="470" rx="8" fill="#0B0A09" stroke="#26221F" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="28" rx="1" fill="#FF6B1A"/>
+  <text x="58" y="52" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">KILN 1200</text>
+  <text x="58" y="70" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Warm carbon soot, unbleached bone, molten glaze orange. Zero neon purple.</text>
+  <text x="830" y="52" text-anchor="end" fill="#6E665B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">AGY CLI v1.6.1+</text>
+  <line x1="40" y1="90" x2="830" y2="90" stroke="#26221F" stroke-width="1"/>
+  <text x="40" y="122" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4">SURFACES &amp; CORE</text>
+      <rect x="40" y="132" width="104" height="44" rx="4" fill="#0B0A09" stroke="#26221F" stroke-width="1"/>
+      <text x="40" y="192" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">bg</text>
+      <text x="40" y="207" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#0B0A09</text>
+      <rect x="154" y="132" width="104" height="44" rx="4" fill="#161311" stroke="#26221F" stroke-width="1"/>
+      <text x="154" y="192" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">hoverBg</text>
+      <text x="154" y="207" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#161311</text>
+      <rect x="268" y="132" width="104" height="44" rx="4" fill="#26221F" stroke="#26221F" stroke-width="1"/>
+      <text x="268" y="192" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">border</text>
+      <text x="268" y="207" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#26221F</text>
+      <rect x="382" y="132" width="104" height="44" rx="4" fill="#6E665B" stroke="#26221F" stroke-width="1"/>
+      <text x="382" y="192" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">dimFg</text>
+      <text x="382" y="207" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#6E665B</text>
+      <rect x="496" y="132" width="104" height="44" rx="4" fill="#9C9386" stroke="#26221F" stroke-width="1"/>
+      <text x="496" y="192" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">mutedFg</text>
+      <text x="496" y="207" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#9C9386</text>
+      <rect x="610" y="132" width="104" height="44" rx="4" fill="#E8E2D6" stroke="#26221F" stroke-width="1"/>
+      <text x="610" y="192" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">fg</text>
+      <text x="610" y="207" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#E8E2D6</text>
+      <rect x="724" y="132" width="104" height="44" rx="4" fill="#FF6B1A" stroke="#26221F" stroke-width="1"/>
+      <text x="724" y="192" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">accent</text>
+      <text x="724" y="207" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#FF6B1A</text>
+  <text x="40" y="240" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4">MESSAGES, TOOLS &amp; STATUS</text>
+      <rect x="40" y="250" width="104" height="44" rx="4" fill="#7CC4B8" stroke="#26221F" stroke-width="1"/>
+      <text x="40" y="310" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">userFg</text>
+      <text x="40" y="325" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#7CC4B8</text>
+      <rect x="154" y="250" width="104" height="44" rx="4" fill="#94C973" stroke="#26221F" stroke-width="1"/>
+      <text x="154" y="310" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">agentFg</text>
+      <text x="154" y="325" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#94C973</text>
+      <rect x="268" y="250" width="104" height="44" rx="4" fill="#F2A65A" stroke="#26221F" stroke-width="1"/>
+      <text x="268" y="310" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">toolFg</text>
+      <text x="268" y="325" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#F2A65A</text>
+      <rect x="382" y="250" width="104" height="44" rx="4" fill="#D98C6C" stroke="#26221F" stroke-width="1"/>
+      <text x="382" y="310" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">taskFg</text>
+      <text x="382" y="325" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#D98C6C</text>
+      <rect x="496" y="250" width="104" height="44" rx="4" fill="#E6B84C" stroke="#26221F" stroke-width="1"/>
+      <text x="496" y="310" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">warningFg</text>
+      <text x="496" y="325" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#E6B84C</text>
+      <rect x="610" y="250" width="104" height="44" rx="4" fill="#E85A4F" stroke="#26221F" stroke-width="1"/>
+      <text x="610" y="310" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">errorFg</text>
+      <text x="610" y="325" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#E85A4F</text>
+      <rect x="724" y="250" width="104" height="44" rx="4" fill="#6BA8C4" stroke="#26221F" stroke-width="1"/>
+      <text x="724" y="310" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">linkFg</text>
+      <text x="724" y="325" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#6BA8C4</text>
+  <text x="40" y="358" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.4">SYNTAX TOKENS</text>
+      <rect x="40" y="368" width="104" height="44" rx="4" fill="#FF6B1A" stroke="#26221F" stroke-width="1"/>
+      <text x="40" y="428" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">keyword</text>
+      <text x="40" y="443" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#FF6B1A</text>
+      <rect x="154" y="368" width="104" height="44" rx="4" fill="#A6C97E" stroke="#26221F" stroke-width="1"/>
+      <text x="154" y="428" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">string</text>
+      <text x="154" y="443" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#A6C97E</text>
+      <rect x="268" y="368" width="104" height="44" rx="4" fill="#E8C99A" stroke="#26221F" stroke-width="1"/>
+      <text x="268" y="428" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">func</text>
+      <text x="268" y="443" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#E8C99A</text>
+      <rect x="382" y="368" width="104" height="44" rx="4" fill="#6BA8C4" stroke="#26221F" stroke-width="1"/>
+      <text x="382" y="428" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">type</text>
+      <text x="382" y="443" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#6BA8C4</text>
+      <rect x="496" y="368" width="104" height="44" rx="4" fill="#E6B84C" stroke="#26221F" stroke-width="1"/>
+      <text x="496" y="428" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">number</text>
+      <text x="496" y="443" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#E6B84C</text>
+      <rect x="610" y="368" width="104" height="44" rx="4" fill="#E85A4F" stroke="#26221F" stroke-width="1"/>
+      <text x="610" y="428" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">atom</text>
+      <text x="610" y="443" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#E85A4F</text>
+      <rect x="724" y="368" width="104" height="44" rx="4" fill="#7F766B" stroke="#26221F" stroke-width="1"/>
+      <text x="724" y="428" fill="#E8E2D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">comment</text>
+      <text x="724" y="443" fill="#9C9386" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#7F766B</text>
+</svg>

@@ -1,0 +1,23 @@
+# Kiln Paper — generated from themes/
+background = #F4EFE6
+foreground = #1C1917
+cursor-color = #B8440E
+cursor-text = #F4EFE6
+selection-background = #E6BE73
+selection-foreground = #1C1917
+palette = 0=#D6CEC2
+palette = 1=#AD2820
+palette = 2=#3D6B2E
+palette = 3=#8A6208
+palette = 4=#1E5F82
+palette = 5=#8F4A32
+palette = 6=#1B6B63
+palette = 7=#5C544B
+palette = 8=#786F63
+palette = 9=#9E2A22
+palette = 10=#2F5E22
+palette = 11=#9A5B0E
+palette = 12=#1E5F82
+palette = 13=#B8440E
+palette = 14=#1B6B63
+palette = 15=#1C1917

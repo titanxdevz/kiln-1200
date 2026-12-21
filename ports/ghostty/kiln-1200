@@ -1,0 +1,23 @@
+# Kiln 1200 — generated from themes/
+background = #0B0A09
+foreground = #E8E2D6
+cursor-color = #FF6B1A
+cursor-text = #0B0A09
+selection-background = #6B3D14
+selection-foreground = #E8E2D6
+palette = 0=#26221F
+palette = 1=#E85A4F
+palette = 2=#94C973
+palette = 3=#E6B84C
+palette = 4=#6BA8C4
+palette = 5=#D98C6C
+palette = 6=#7CC4B8
+palette = 7=#9C9386
+palette = 8=#6E665B
+palette = 9=#F07267
+palette = 10=#9CD17B
+palette = 11=#F2A65A
+palette = 12=#6BA8C4
+palette = 13=#FF6B1A
+palette = 14=#7CC4B8
+palette = 15=#E8E2D6

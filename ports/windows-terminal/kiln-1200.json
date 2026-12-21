@@ -1,0 +1,23 @@
+{
+  "name": "Kiln 1200",
+  "background": "#0B0A09",
+  "foreground": "#E8E2D6",
+  "cursorColor": "#FF6B1A",
+  "selectionBackground": "#6B3D14",
+  "black": "#26221F",
+  "red": "#E85A4F",
+  "green": "#94C973",
+  "yellow": "#E6B84C",
+  "blue": "#6BA8C4",
+  "purple": "#D98C6C",
+  "cyan": "#7CC4B8",
+  "white": "#9C9386",
+  "brightBlack": "#6E665B",
+  "brightRed": "#F07267",
+  "brightGreen": "#9CD17B",
+  "brightYellow": "#F2A65A",
+  "brightBlue": "#6BA8C4",
+  "brightPurple": "#FF6B1A",
+  "brightCyan": "#7CC4B8",
+  "brightWhite": "#E8E2D6"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Kiln Paper",
+  "background": "#F4EFE6",
+  "foreground": "#1C1917",
+  "cursorColor": "#B8440E",
+  "selectionBackground": "#E6BE73",
+  "black": "#D6CEC2",
+  "red": "#AD2820",
+  "green": "#3D6B2E",
+  "yellow": "#8A6208",
+  "blue": "#1E5F82",
+  "purple": "#8F4A32",
+  "cyan": "#1B6B63",
+  "white": "#5C544B",
+  "brightBlack": "#786F63",
+  "brightRed": "#9E2A22",
+  "brightGreen": "#2F5E22",
+  "brightYellow": "#9A5B0E",
+  "brightBlue": "#1E5F82",
+  "brightPurple": "#B8440E",
+  "brightCyan": "#1B6B63",
+  "brightWhite": "#1C1917"
+}
